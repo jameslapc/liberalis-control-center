@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+desktop-venv/
+.venv/
+dist/
+build/
+*.db
+config.json
+.pytest_cache/
